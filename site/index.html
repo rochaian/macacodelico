@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aspília · Siga o Instinto — Macaco Délico</title>
+  <meta name="description" content="Aspília, a nova coleção Macaco Délico. Na mata, os chimpanzés engolem a folha da aspília para limpar o corpo do que faz mal. Roupas que nascem da natureza e te conectam com o que é essencial: você.">
+  <meta name="theme-color" content="#1F4D3A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aspília · Siga o Instinto — Macaco Délico">
+  <meta property="og:description" content="O mundo te intoxica. Faça como o macaco. Nova coleção Macaco Délico.">
+  <meta property="og:image" content="img/og.jpg">
+  <link rel="icon" href="img/logo-macacodelico.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Mundo de fundo: camada tóxica (neon) que se dissolve com o scroll -->
+<div class="world" aria-hidden="true">
+  <div class="world__toxic"></div>
+  <div class="world__scan"></div>
+  <ul class="toxins">
+    <li style="--x:6%;--y:16%;--r:-8deg;--f:70vh;--rr:-40deg">notificação</li>
+    <li style="--x:70%;--y:9%;--r:6deg;--f:90vh;--rr:30deg">pressa</li>
+    <li style="--x:44%;--y:5%;--r:-3deg;--f:110vh;--rr:-20deg">boleto</li>
+    <li style="--x:84%;--y:34%;--r:12deg;--f:80vh;--rr:55deg">algoritmo</li>
+    <li style="--x:3%;--y:58%;--r:5deg;--f:95vh;--rr:-35deg">comparação</li>
+    <li style="--x:58%;--y:80%;--r:-10deg;--f:60vh;--rr:25deg">ansiedade</li>
+    <li style="--x:30%;--y:88%;--r:4deg;--f:75vh;--rr:-60deg">ruído</li>
+    <li style="--x:88%;--y:70%;--r:-6deg;--f:85vh;--rr:40deg">excesso</li>
+    <li style="--x:24%;--y:76%;--r:9deg;--f:100vh;--rr:-25deg">tela 14h/dia</li>
+    <li style="--x:76%;--y:52%;--r:-12deg;--f:65vh;--rr:50deg">trânsito</li>
+  </ul>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#topo" class="nav__brand" aria-label="Macaco Délico — início">
+    <img src="img/logo-macacodelico.png" alt="" width="40" height="40">
+    <span>Macaco Délico</span>
+  </a>
+  <nav class="nav__links" aria-label="Seções">
+    <a href="#ritual">Ritual</a>
+    <a href="#herbario">Herbário</a>
+    <a href="#tribo">Tribo</a>
+    <a href="#instinto" class="nav__cta">Comprar</a>
+  </nav>
+</header>
+
+<div class="meter" aria-hidden="true">
+  <span class="meter__label">toxinas</span>
+  <span class="meter__bar"><i></i></span>
+  <span class="meter__num">100%</span>
+</div>
+
+<main id="topo">
+
+  <!-- 1. INTOXICADO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__text">
+      <p class="kicker">Coleção Aspília · Macaco Délico</p>
+      <h1 id="hero-title" class="glitch" data-text="O mundo te intoxica.">O mundo<br>te <em>intoxica.</em></h1>
+      <p class="hero__lede">Pressa, ruído, tela, excesso. A gente engole isso tudo, todo dia, e o corpo sente.</p>
+      <a class="hero__cue" href="#ritual">Role e faça como o macaco <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="hero__photo">
+      <img src="img/img_9490.webp" srcset="img/img_9490-sm.webp 480w, img/img_9490.webp 1067w" sizes="(max-width: 760px) 90vw, 42vw" alt="Pessoa com máscara de macaco e camisa psicodélica agachada sobre fundo rosa, refletida no chão" width="1067" height="1600" fetchpriority="high">
+      <span class="stamp">contaminado</span>
+    </figure>
+    <div class="ticker" aria-hidden="true"><div class="ticker__track">
+      <span>⚠ alerta de excesso</span><span>⚠ 47 notificações não lidas</span><span>⚠ ruído acima do limite</span><span>⚠ alerta de excesso</span><span>⚠ 47 notificações não lidas</span><span>⚠ ruído acima do limite</span><span>⚠ alerta de excesso</span><span>⚠ 47 notificações não lidas</span><span>⚠ ruído acima do limite</span>
+    </div></div>
+  </section>
+
+  <!-- 2. RITUAL (scroll pinado: a flor desenha, o mundo limpa) -->
+  <section id="ritual" class="ritual" aria-label="O ritual da aspília">
+    <div class="ritual__stage">
+      <div class="ritual__steps">
+        <article class="step" data-step="0">
+          <p class="step__n">01 · sentir</p>
+          <p class="step__t">Na mata da Tanzânia, um chimpanzé passa mal. Ninguém ensinou o que fazer.</p>
+        </article>
+        <article class="step" data-step="1">
+          <p class="step__n">02 · buscar</p>
+          <p class="step__t">Ele procura a <em>Aspilia</em>. Dobra a folha áspera e engole inteira, cedo, de estômago vazio.</p>
+        </article>
+        <article class="step" data-step="2">
+          <p class="step__n">03 · limpar</p>
+          <p class="step__t">A folha atravessa o corpo e leva embora o que fazia mal. Cientista chama de <em>zoofarmacognosia</em>. A gente chama de instinto.</p>
+        </article>
+        <article class="step step--final" data-step="3">
+          <p class="step__n">04 · seguir</p>
+          <h2 class="wordmark">Aspília</h2>
+          <p class="step__sub">Siga o instinto.</p>
+          <p class="step__t step__t--sm">Roupas que nascem da natureza e te conectam com o que é essencial: <strong>você</strong>.</p>
+        </article>
+      </div>
+
+      <svg class="flower" viewBox="0 0 400 560" role="img" aria-label="Ilustração da flor aspília se desenhando">
+        <g class="flower__lines" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle class="draw" pathLength="1" cx="200" cy="200" r="158" stroke-dasharray="1" stroke-width="1.2"/>
+          <path class="draw" pathLength="1" d="M200 548 C 206 470, 186 390, 196 300 C 202 262, 200 240, 200 232"/>
+          <path class="draw" pathLength="1" d="M197 430 C 150 418, 100 380, 74 318 C 128 322, 176 362, 197 430 Z"/>
+          <path class="draw" pathLength="1" d="M197 430 C 160 400, 120 360, 90 330"/>
+          <path class="draw" pathLength="1" d="M199 372 C 250 352, 300 306, 326 246 C 272 256, 222 302, 199 372 Z"/>
+          <path class="draw" pathLength="1" d="M199 372 C 240 336, 280 296, 312 262"/>
+          <path class="draw" pathLength="1" d="M194 488 C 160 486, 128 470, 112 446 C 146 444, 178 458, 194 488 Z"/>
+          <path class="draw" pathLength="1" d="M198 300 C 232 290, 258 270, 270 250"/>
+          <path class="draw" pathLength="1" d="M270 250 m -16 0 a 16 16 0 1 0 32 0 a 16 16 0 1 0 -32 0"/>
+          <path class="draw" pathLength="1" d="M60 120 l 8 0 m -4 -4 l 0 8 M330 90 l 10 0 m -5 -5 l 0 10 M340 420 l 8 0 m -4 -4 l 0 8 M70 470 l 8 0 m -4 -4 l 0 8"/>
+          <path class="draw" pathLength="1" d="M92 210 a 22 22 0 1 0 22 -26 a 16 16 0 1 1 -22 26"/>
+        </g>
+        <g class="flower__bloom">
+          <g class="petals" stroke="#2A1D12" stroke-width="1.6">
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(0 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(25.7 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(51.4 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(77.1 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(102.8 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(128.5 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(154.2 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(180 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(205.7 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(231.4 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(257.1 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(282.8 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(308.5 200 196)"/>
+            <ellipse cx="200" cy="146" rx="13" ry="40" transform="rotate(334.2 200 196)"/>
+          </g>
+          <circle cx="200" cy="196" r="27" fill="#7A4E12" stroke="#2A1D12" stroke-width="1.6"/>
+          <g fill="#3B260C">
+            <circle cx="192" cy="188" r="2.4"/><circle cx="206" cy="186" r="2.4"/><circle cx="212" cy="198" r="2.4"/>
+            <circle cx="200" cy="200" r="2.4"/><circle cx="188" cy="202" r="2.4"/><circle cx="196" cy="211" r="2.4"/><circle cx="208" cy="209" r="2.4"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 3. MEDICINA SILENCIOSA -->
+  <section class="manifesto" aria-labelledby="manifesto-title">
+    <div class="manifesto__grid">
+      <div>
+        <p class="kicker kicker--ink">Medicina silenciosa</p>
+        <h2 id="manifesto-title" class="big-quote reveal">Desintoxicar não é ficar sem cor. É <em>escolher</em> o que fica.</h2>
+        <ol class="pillars">
+          <li class="reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44 C 24 30, 24 20, 24 6 M24 18 C 14 16, 8 10, 6 4 C 16 6, 22 10, 24 18 M24 28 C 34 26, 40 20, 42 14 C 32 15, 26 20, 24 28"/></svg>
+            <h3>Sentir</h3>
+            <p>O corpo avisa antes da cabeça entender. Escuta.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 L24 22 M24 22 C 18 28, 12 32, 6 44 M24 22 C 30 28, 36 32, 42 44 M24 22 L 24 44 M16 32 C 12 34, 10 38, 10 42 M32 32 C 36 34, 38 38, 38 42"/></svg>
+            <h3>Limpar</h3>
+            <p>Tira o excesso. Do armário, da agenda, da timeline.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><path d="M24 4 v8 M24 36 v8 M4 24 h8 M36 24 h8 M10 10 l6 6 M32 32 l6 6 M38 10 l-6 6 M16 32 l-6 6"/></svg>
+            <h3>Seguir</h3>
+            <p>O que sobra é você. Vai por ele.</p>
+          </li>
+        </ol>
+      </div>
+      <figure class="arch reveal">
+        <img src="img/img_9316.webp" srcset="img/img_9316-sm.webp 480w, img/img_9316.webp 1067w" sizes="(max-width: 760px) 90vw, 38vw" alt="Costas do corta-vento areia com a estampa botânica Aspília Medicina Silenciosa" loading="lazy" width="1067" height="1600">
+        <figcaption>Corta-vento Medicina Silenciosa, a estampa é o mapa do ritual.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4. HERBÁRIO (catálogo) -->
+  <section id="herbario" class="herbario" aria-labelledby="herbario-title">
+    <header class="herbario__head">
+      <p class="kicker kicker--ink">Herbário Aspília · coleção completa</p>
+      <h2 id="herbario-title" class="section-title">Cada peça, <em>um espécime.</em></h2>
+      <p class="herbario__lede">Catalogamos a coleção como um botânico cataloga plantas: nome, cor, propriedade. Passe o mouse (ou toque) para ver o outro lado.</p>
+      <div class="filters" role="group" aria-label="Filtrar peças">
+        <button class="chip is-on" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="chip" data-filter="corta-vento" aria-pressed="false">Corta-vento</button>
+        <button class="chip" data-filter="camisetas" aria-pressed="false">Camisetas &amp; regatas</button>
+        <button class="chip" data-filter="cabeca" aria-pressed="false">Bonés &amp; bucket</button>
+        <button class="chip" data-filter="saias" aria-pressed="false">Saias</button>
+        <button class="chip" data-filter="acessorios" aria-pressed="false">Acessórios</button>
+      </div>
+    </header>
+    <div class="specimens" id="specimens"></div>
+  </section>
+
+  <!-- 5. TRIBO (a cor volta, escolhida) -->
+  <section id="tribo" class="tribo" aria-labelledby="tribo-title">
+    <div class="tribo__intro">
+      <p class="kicker">A tribo</p>
+      <h2 id="tribo-title" class="section-title section-title--light">Limpo não é<br><em>sem cor.</em></h2>
+      <p>O Macaco Délico sempre foi vibe, cor, paz e amor. A Aspília não apaga nada disso. Só tira o que sobra.</p>
+    </div>
+    <div class="collage">
+      <figure class="collage__a reveal"><img src="img/capa-colecao.webp" srcset="img/capa-colecao-sm.webp 720w, img/capa-colecao.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Grupo de cinco pessoas com o macaco mascarado à frente, fundo rosa" loading="lazy" width="1600" height="1067"></figure>
+      <figure class="collage__b reveal"><img src="img/img_9482.webp" srcset="img/img_9482-sm.webp 480w, img/img_9482.webp 1067w" sizes="(max-width: 760px) 50vw, 30vw" alt="Macaco mascarado agachado com camisa psicodélica" loading="lazy" width="1067" height="1600"></figure>
+      <figure class="collage__c reveal"><img src="img/img_9564.webp" srcset="img/img_9564-sm.webp 480w, img/img_9564.webp 1067w" sizes="(max-width: 760px) 50vw, 30vw" alt="Quatro pessoas em pé atrás do macaco mascarado, luz rosa e azul" loading="lazy" width="1067" height="1600"></figure>
+      <figure class="collage__d reveal"><img src="img/img_9544.webp" srcset="img/img_9544-sm.webp 720w, img/img_9544.webp 1600w" sizes="(max-width: 760px) 100vw, 40vw" alt="Bastidores do ensaio: o macaco agachado enquanto o grupo caminha pelo estúdio" loading="lazy" width="1600" height="1067"></figure>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee__track">
+      <span>Siga o instinto</span><i>✺</i><span>Medicina silenciosa</span><i>✺</i><span>Equilíbrio e liberdade</span><i>✺</i><span>Siga o instinto</span><i>✺</i><span>Medicina silenciosa</span><i>✺</i><span>Equilíbrio e liberdade</span><i>✺</i>
+    </div></div>
+  </section>
+
+  <!-- 6. LOOKBOOK horizontal -->
+  <section class="lookbook" aria-labelledby="lookbook-title">
+    <div class="lookbook__pin">
+      <div class="lookbook__head">
+        <p class="kicker kicker--ink">Lookbook</p>
+        <h2 id="lookbook-title" class="section-title">Vestido de <em>instinto.</em></h2>
+      </div>
+      <div class="lookbook__track">
+        <figure><img src="img/img_9064-sm.webp" srcset="img/img_9064-sm.webp 480w, img/img_9064.webp 1067w" sizes="40vh" alt="Saia longa terracota com cropped areia" loading="lazy"><figcaption>Saia longa terracota + cropped areia</figcaption></figure>
+        <figure><img src="img/img_9111-sm.webp" srcset="img/img_9111-sm.webp 480w, img/img_9111.webp 1067w" sizes="40vh" alt="Homem de cabelo grisalho vestindo o capuz do corta-vento areia" loading="lazy"><figcaption>Corta-vento Chimpanzé · areia</figcaption></figure>
+        <figure><img src="img/img_9290-sm.webp" srcset="img/img_9290-sm.webp 480w, img/img_9290.webp 1067w" sizes="40vh" alt="Casal sorrindo com camisetas areia e café" loading="lazy"><figcaption>Textura areia &amp; café</figcaption></figure>
+        <figure><img src="img/bone-laranja-regata-preta-sm.webp" srcset="img/bone-laranja-regata-preta-sm.webp 480w, img/bone-laranja-regata-preta.webp 1067w" sizes="40vh" alt="Homem de óculos escuros com boné laranja e regata preta" loading="lazy"><figcaption>Boné Aspília laranja + regata preta</figcaption></figure>
+        <figure><img src="img/img_9206-sm.webp" srcset="img/img_9206-sm.webp 480w, img/img_9206.webp 1067w" sizes="40vh" alt="Mulher tatuada de perfil com 5-panel verde-limão" loading="lazy"><figcaption>5-Panel Cogumelo · verde-limão</figcaption></figure>
+        <figure><img src="img/img_9301-sm.webp" srcset="img/img_9301-sm.webp 480w, img/img_9301.webp 1067w" sizes="40vh" alt="Mulher equilibrada em uma perna com corta-vento areia e short jeans" loading="lazy"><figcaption>Equilíbrio e liberdade</figcaption></figure>
+        <figure><img src="img/img_9166-sm.webp" srcset="img/img_9166-sm.webp 480w, img/img_9166.webp 1067w" sizes="40vh" alt="Homem de óculos escuros fechando o corta-vento preto" loading="lazy"><figcaption>Corta-vento Noite · preto</figcaption></figure>
+        <figure><img src="img/img_9236-sm.webp" srcset="img/img_9236-sm.webp 480w, img/img_9236.webp 1067w" sizes="40vh" alt="Mulher de óculos escuros com camiseta café" loading="lazy"><figcaption>Camiseta café</figcaption></figure>
+        <figure><img src="img/img_9402-sm.webp" srcset="img/img_9402-sm.webp 480w, img/img_9402.webp 1067w" sizes="40vh" alt="Dupla com camisetas textura areia" loading="lazy"><figcaption>Textura areia · dupla</figcaption></figure>
+        <figure><img src="img/img_9005-sm.webp" srcset="img/img_9005-sm.webp 480w, img/img_9005.webp 1067w" sizes="40vh" alt="Mulher com saia longa preta e cropped terracota" loading="lazy"><figcaption>Saia longa preta + cropped terracota</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CTA -->
+  <section id="instinto" class="instinto" aria-labelledby="cta-title">
+    <img class="instinto__logo" src="img/logo-macacodelico.png" alt="Logo Macaco Délico" width="140" height="140" loading="lazy">
+    <h2 id="cta-title" class="instinto__title">Siga o<br><em>instinto.</em></h2>
+    <p class="instinto__lede">A coleção Aspília já está disponível. Escolhe a tua peça e fala com a gente.</p>
+    <div class="instinto__actions">
+      <a class="btn btn--sun" id="cta-whats" href="#" target="_blank" rel="noopener">Comprar pelo WhatsApp</a>
+      <a class="btn btn--ghost" id="cta-loja" href="#" target="_blank" rel="noopener">Ver a loja online</a>
+      <a class="btn btn--ghost" id="cta-insta" href="#" target="_blank" rel="noopener">@macacodelico</a>
+    </div>
+    <footer class="foot">
+      <p>Macaco Délico · Coleção Aspília · Siga o Instinto</p>
+      <p class="foot__sci">O uso da <em>Aspilia</em> por chimpanzés foi descrito por Wrangham &amp; Nishida (1983) na Tanzânia; Huffman (1997) mostrou que as folhas ásperas, engolidas inteiras, ajudam a expelir parasitas intestinais.</p>
+    </footer>
+  </section>
+</main>
+
+<script src="produtos.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
