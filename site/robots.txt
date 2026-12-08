@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://macacodelico.com.br/sitemap.xml
